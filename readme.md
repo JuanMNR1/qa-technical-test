@@ -77,3 +77,5 @@ Se desarrollaron pruebas automatizadas para:
 - Implementación del patrón **Page Object Model (POM)** para mejorar la mantenibilidad.
 - Uso de datos dinámicos en las pruebas API mediante el `bookingId` generado durante la ejecución.
 - Automatización de la ejecución mediante GitHub Actions para validar continuamente el proyecto.
+
+Última actualización: documentación final y evidencias de ejecución agregadas.
