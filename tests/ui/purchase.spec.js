@@ -30,7 +30,7 @@ test('Usuario puede comprar productos mas barato y mas caro', async ({ page }) =
 
 const items = await cartPage.getCartItems();
 
-expect(items).toBe(5);
+expect(items).toBe(2);
 
 await cartPage.checkout();
 

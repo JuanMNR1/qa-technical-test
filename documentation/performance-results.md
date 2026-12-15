@@ -1,19 +1,19 @@
 # Performance Test Results
 
-# Scenario
+# Escenario
 
 - Tool: k6
 - Endpoint: GET /booking
 - Virtual Users: 10
 - Duration: 30 seconds
 
-# Results
+# Resultados
 
 - Total requests: 230
 - Throughput: 7.39 requests/sec
 - Failed requests: 0%
 
-# Response Times
+# Tiempos de respuesta
 
 - Average: 322.79 ms
 - P90: 358.24 ms
